@@ -3,9 +3,9 @@ using Microsoft.SemanticKernel;
 using Microsoft.SemanticKernel.ChatCompletion;
 
 var builder = Kernel.CreateBuilder().AddOpenAIChatCompletion(
-    modelId: "docker.io/qwen3:0.6B-F16",
+    modelId: "qwen3:0.6B-F16",
     apiKey: "ClaveGenerica",
-    endpoint: new Uri("http://localhost:12434/engines/llama.cpp/cpp/v1")
+    endpoint: new Uri("http://localhost:12434/engines/llama.cpp/v1")
 );
 
 var kernel = builder.Build();

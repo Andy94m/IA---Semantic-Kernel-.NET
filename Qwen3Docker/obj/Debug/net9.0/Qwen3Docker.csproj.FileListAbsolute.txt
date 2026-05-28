@@ -50,3 +50,4 @@ C:\Users\Andy\Desktop\Qwen3docker\Qwen3Docker\obj\Debug\net9.0\refint\Qwen3Docke
 C:\Users\Andy\Desktop\Qwen3docker\Qwen3Docker\obj\Debug\net9.0\Qwen3Docker.pdb
 C:\Users\Andy\Desktop\Qwen3docker\Qwen3Docker\obj\Debug\net9.0\Qwen3Docker.genruntimeconfig.cache
 C:\Users\Andy\Desktop\Qwen3docker\Qwen3Docker\obj\Debug\net9.0\ref\Qwen3Docker.dll
+C:\Users\Andy\Desktop\Qwen3docker\Qwen3Docker\obj\Debug\net9.0\Qwen3Docker.sourcelink.json
